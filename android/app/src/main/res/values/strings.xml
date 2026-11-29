@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Absen Kerja</string>
+    <string name="title_activity_main">Absen Kerja</string>
+    <string name="package_name">com.alvairo.absenkerja</string>
+    <string name="custom_url_scheme">com.alvairo.absenkerja</string>
+</resources>
